@@ -17,13 +17,19 @@ public class LogEventController {
 
     // 로그 저장
     @PostMapping
-    public LogEvent createLog(@RequestBody LogEvent logEvent) {
+    public LogEvent saveLog(@RequestBody LogEvent logEvent) {
         return logEventService.saveLog(logEvent);
     }
 
     // 로그 조회
     @GetMapping
-    public List<LogEvent> getLogs() {
+    public List<LogEvent> getAllLogs() {
         return logEventService.getAllLogs();
+    }
+
+    // IP로 특정 로그 조회
+    @GetMapping("/ip/{ip}")
+    public List<LogEvent> getLogsByIp(@PathVariable String ip){
+        return logEventService.getLogsByIp(ip);
     }
 }
