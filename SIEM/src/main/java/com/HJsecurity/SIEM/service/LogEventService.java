@@ -3,7 +3,6 @@ package com.HJsecurity.SIEM.service;
 import com.HJsecurity.SIEM.domain.LogEvent;
 import com.HJsecurity.SIEM.repository.LogEventRepository;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 
