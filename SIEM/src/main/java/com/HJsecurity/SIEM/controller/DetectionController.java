@@ -1,5 +1,6 @@
 package com.HJsecurity.SIEM.controller;
 
+import com.HJsecurity.SIEM.domain.Alert;
 import com.HJsecurity.SIEM.service.DetectionService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -17,13 +18,7 @@ public class DetectionController {
     }
 
     @GetMapping("/bruteforce/{ip}")
-    public String detect (@PathVariable String ip) {
-        if (detectionService.detectBruteForce(ip)) {
-            return "Brute Force Attack Detected";
-        }
-        else {
-            return "No Attack";
-        }
+    public Alert detect (@PathVariable String ip) {
+        return detectionService.detectBruteForce(ip);
     }
-
 }
