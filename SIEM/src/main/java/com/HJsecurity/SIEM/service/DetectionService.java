@@ -5,7 +5,6 @@ import com.HJsecurity.SIEM.domain.LogEvent;
 import com.HJsecurity.SIEM.repository.AlertRepository;
 import com.HJsecurity.SIEM.repository.LogEventRepository;
 import org.springframework.stereotype.Service;
-import org.springframework.web.servlet.handler.BeanNameUrlHandlerMapping;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
