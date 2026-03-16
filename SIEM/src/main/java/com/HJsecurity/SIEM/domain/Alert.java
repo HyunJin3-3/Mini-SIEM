@@ -18,6 +18,7 @@ public class Alert {
     private Long id;
     private String attackType;
     private String sourceIp;
+    private int count;
     @CreationTimestamp
     private LocalDateTime attackTime;
 }
