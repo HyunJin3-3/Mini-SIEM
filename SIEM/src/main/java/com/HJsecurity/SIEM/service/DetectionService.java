@@ -16,7 +16,7 @@ public class DetectionService {
     private final LogEventRepository logEventRepository;
     private final AlertRepository alertRepository;
 
-    public DetectionService(LogEventRepository logEventRepository, AlertRepository alertRepository, BeanNameUrlHandlerMapping beanNameUrlHandlerMapping) {
+    public DetectionService(LogEventRepository logEventRepository, AlertRepository alertRepository) {
         this.logEventRepository = logEventRepository;
         this.alertRepository = alertRepository;
     }
