@@ -15,20 +15,17 @@ public class DetectionService {
 
     private final LogEventRepository logEventRepository;
     private final AlertRepository alertRepository;
-    private final BeanNameUrlHandlerMapping beanNameUrlHandlerMapping;
-
-    private String bruteForce_A = "BruteForce-Attack";
 
     public DetectionService(LogEventRepository logEventRepository, AlertRepository alertRepository, BeanNameUrlHandlerMapping beanNameUrlHandlerMapping) {
         this.logEventRepository = logEventRepository;
         this.alertRepository = alertRepository;
-        this.beanNameUrlHandlerMapping = beanNameUrlHandlerMapping;
     }
 
     // BruteForce 공격 탐지
     public Alert detectBruteForce(String ip) {
 
         int failCount = 0;
+        String bruteForce_A = "BruteForce-Attack";
         List<LogEvent> logs = logEventRepository.findBySourceIp(ip);
 
         for (LogEvent log : logs) {
